@@ -5,10 +5,10 @@
   "type": "module",
   "homepage": "https://github.com/Angellvz/WepProject",
   "scripts": {
-    "dev": "vite",
+    "dev": "node init && vite",
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build",
-    "build": "vite build",
+    "build": "node init && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
